@@ -29,6 +29,11 @@ An attestation verifier’s role is to see whether this evidence constitutes a t
 ## Attestation Interactions
 For the sake of completeness two interactions of the Entity (here shown as Attester, as per RATS Architecture document), with the Relying Party and the Verifier is shown below.
 
+* Passport Model
+
+In this model, an Attester conveys Evidence to a Verifier, which compares the Evidence against its appraisal policy. The Verifier then gives back an Attestation Result which the Attester treats as opaque data.
+
+The Attester does not consume the Attestation Result, but might cache it. The Attester can then present the Attestation Result to a Relying Party, which makes trust decisions about the Attester based on the contents of Attestation Results and its own appraisal policy. The Attester may also present the same Attestation Result to other Relying Parties.
 
 ~~~~ aasvg
        .------------.
@@ -47,3 +52,26 @@ For the sake of completeness two interactions of the Entity (here shown as Attes
        '------------'              '-------------'
 ~~~~
 
+* Background Check Model
+
+In this model, an Attester conveys Evidence to a Relying Party, which treats it as opaque and simply
+forwards it on to a Verifier.  The Verifier compares the Evidence against
+its appraisal policy, and returns an Attestation Result to the Relying Party.
+The Relying Party then makes trust decisions about the Attester based on the contents of Attestation Results and its own appraisal policy.
+
+~~~~ aasvg
+                                .-------------.
+                                |             | Compare Evidence
+                                |   Verifier  | against appraisal
+                                |             | policy
+                                '--------+----'
+                                     ^   |
+                            Evidence |   | Attestation
+                                     |   | Result
+                                     |   v
+   .------------.               .----|--------.
+   |            +-------------->|---'         | Compare Attestation
+   |  Attester  |   Evidence    |     Relying | Result against
+   |            |               |      Party  | appraisal policy
+   '------------'               '-------------'
+~~~~
