@@ -11,7 +11,7 @@ The means by which an entity can be evaluated for trustworthiness is known as at
 ## Process of Attestation
 Broadly speaking, attestation is a matched pair of the following operations: 
 
-* ** Endorsements** – this is the process by which supply chain actors (including hardware providers, firmware providers and software providers) define and publish the authoritative properties of a valid system. These properties can take various forms. The unique identity of a manufactured device might be an example of an endorsement. Such an identity might take the form of a certified public key. Another example of an endorsement might be the measurement (hash or checksum) of a firmware binary within the platform. The firmware provider would be able to publish the expected measurements of known-good firmware binaries. 
+* **Endorsements** – this is the process by which supply chain actors (including hardware providers, firmware providers and software providers) define and publish the authoritative properties of a valid system. These properties can take various forms. The unique identity of a manufactured device might be an example of an endorsement. Such an identity might take the form of a certified public key. Another example of an endorsement might be the measurement (hash or checksum) of a firmware binary within the platform. The firmware provider would be able to publish the expected measurements of known-good firmware binaries. 
 
 * **Verification** – this is the process by which an actual target compute system is checked and evaluated against the known endorsements. Bundles of evidence from the entity are obtained at runtime. 
 
