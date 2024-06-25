@@ -30,3 +30,20 @@ An attestation verifier’s role is to see whether this evidence constitutes a t
 For the sake of completeness two interactions of the Entity (here shown as Attester, as per RATS Architecture document), with the Relying Party and the Verifier is shown below.
 
 
+~~~~ aasvg
+       .------------.
+       |            | Compare Evidence
+       |  Verifier  | against appraisal policy
+       |            |
+       '--------+---'
+           ^    |
+  Evidence |    | Attestation
+           |    | Result
+           |    v
+       .---+--------.              .-------------.
+       |            +------------->|             | Compare Attestation
+       |  Attester  | Attestation  |   Relying   | Result against
+       |            | Result       |    Party    | appraisal policy
+       '------------'              '-------------'
+~~~~
+
