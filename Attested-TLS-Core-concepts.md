@@ -15,8 +15,9 @@ Broadly speaking, attestation is a matched pair of the following operations:
 
 * **Verification** – this is the process by which an actual target compute system is checked and evaluated against the known endorsements. Bundles of evidence from the entity are obtained at runtime. 
 
+### Need for an Attestation Verifier
 
-Such evaluation or appraisal of evidence for trustworthiness can be rather complex.
+Evaluation or appraisal of evidence for trustworthiness can be rather complex.
 This is because it requires apriori knowledge about correct Endorsements for the entity prior to performing the appraisal. Hence it is deemed unrealistic that every Relying Party is capable of the appraisal of Evidence. Hence that burden is typically offloaded to an Attestation Verifier. 
 
 Endorsement and verification are a matched pair, entwined in a producer-consumer relationship. There can be no verification without endorsement because endorsement provides the reference and the source of truth against which a running system can be compared. Verification is fundamentally a process of comparison. Verification cannot happen in a vacuum, because then there would be no point of reference, and hence nothing to compare against. 
