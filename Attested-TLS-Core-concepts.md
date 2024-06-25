@@ -1,0 +1,26 @@
+# What is Transport Layer Security (TLS)
+
+## Need for Transport Layer Security (TLS)
+
+
+# What is Attestation ?
+
+An entity (be it a device or a compute environment), sometimes need to make verifiable claims about its security characteristics. This can be needed as a prerequisite step before any secure interaction can be undertaken with the entity. For example, a Relying Party prior to admitting the device in a network or releasing some sensitive resources (data and code) into its compute environment, needs to assess the trustworthiness of the entity.
+The means by which an entity can be evaluated for trustworthiness is known as attestation. Stated alternatively, attestation is the system by which an entity produces evidence about itself that another party can use to evaluate the trustworthiness of that entity.
+
+## Process of Attestation
+Broadly speaking, attestation is a matched pair of the following operations: 
+
+* ** Endorsements** – this is the process by which supply chain actors (including hardware providers, firmware providers and software providers) define and publish the authoritative properties of a valid system. These properties can take various forms. The unique identity of a manufactured device might be an example of an endorsement. Such an identity might take the form of a certified public key. Another example of an endorsement might be the measurement (hash or checksum) of a firmware binary within the platform. The firmware provider would be able to publish the expected measurements of known-good firmware binaries. 
+
+* **Verification** – this is the process by which an actual target compute system is checked and evaluated against the known endorsements. Bundles of evidence from the entity are obtained at runtime. 
+
+
+Such evaluation or appraisal of evidence for trustworthiness can be rather complex.
+This is because it requires apriori knowledge about correct Endorsements for the entity prior to performing the appraisal. Hence it is deemed unrealistic that every Relying Party is capable of the appraisal of Evidence. Hence that burden is typically offloaded to an Attestation Verifier. 
+
+Endorsement and verification are a matched pair, entwined in a producer-consumer relationship. There can be no verification without endorsement because endorsement provides the reference and the source of truth against which a running system can be compared. Verification is fundamentally a process of comparison. Verification cannot happen in a vacuum, because then there would be no point of reference, and hence nothing to compare against. 
+ 
+Although endorsement and verification are a matched pair, they are usually performed by different entities/actors, and at different points in time. 
+
+
