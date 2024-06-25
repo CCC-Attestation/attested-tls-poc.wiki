@@ -15,6 +15,8 @@ Broadly speaking, attestation is a matched pair of the following operations:
 
 * **Verification** – this is the process by which an actual target compute system is checked and evaluated against the known endorsements. Bundles of evidence from the entity are obtained at runtime. 
 
+Although endorsement and verification are a matched pair, they are usually performed by different entities/actors, and at different points in time. 
+
 ### Need for an Attestation Verifier
 
 Evaluation or appraisal of evidence for trustworthiness can be rather complex.
@@ -22,6 +24,9 @@ This is because it requires apriori knowledge about correct Endorsements for the
 
 Endorsement and verification are a matched pair, entwined in a producer-consumer relationship. There can be no verification without endorsement because endorsement provides the reference and the source of truth against which a running system can be compared. Verification is fundamentally a process of comparison. Verification cannot happen in a vacuum, because then there would be no point of reference, and hence nothing to compare against. 
  
-Although endorsement and verification are a matched pair, they are usually performed by different entities/actors, and at different points in time. 
+An attestation verifier’s role is to see whether this evidence constitutes a trustworthy system. When verification passes, the entity is deemed suitable for use, at which point a secure interaction with the entity can be undertaken.
+
+## Attestation Interactions
+For the sake of completeness two interactions of the Entity (here shown as Attester, as per RATS Architecture document), with the Relying Party and the Verifier is shown below.
 
 
